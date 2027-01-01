@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tamil Study Companion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<h1>Tamil Study Companion</h1>
+<div lang="ta">ஆங்கிலப் பாடம், தமிழில் புரியும்படி.</div>
+<button class="light" id="large" aria-pressed="false">Large text</button>
+</div></header>
+<main class="wrap">
+<section>
+<label for="passage">Paste an English textbook passage (40 to 4000 characters). Do not include personal details.</label>
+<textarea id="passage" maxlength="4000"></textarea>
+<div class="muted" id="count">0 / 4000</div>
+<label for="level">Reading level</label>
+<div class="row">
+<select id="level"><option value="simple">Simple</option><option value="standard">Standard</option></select>
+<button class="cta" id="go">Explain in Tamil</button>
+<button id="sample">Try a sample</button>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+<section id="lesson" hidden></section>
+<section>
+<h2>Saved lessons</h2>
+<p class="muted">The last 10 lessons are kept in this browser.</p>
+<div class="row" id="saved"></div>
+</section>
+</main>
+<footer>AI-generated lessons can be wrong. Check your textbook.</footer>
+<script src="app.js"></script>
+</body>
+</html>
